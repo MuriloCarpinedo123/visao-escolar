@@ -1,0 +1,157 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body{
+  background-color: #f2f2f2;
+}
+
+.container{
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card{
+  width: 90%;
+  height: 85vh;
+
+  background-color: white;
+
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  position: relative;
+
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+/* ESQUERDA */
+
+.lado-esquerdo{
+  width: 40%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 50px;
+}
+
+.logo{
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.lado-esquerdo h1{
+  font-size: 60px;
+  color: #001b6b;
+}
+
+.lado-esquerdo span{
+  color: #1f5eff;
+}
+
+/* LINHA */
+
+.linha{
+  width: 1px;
+  height: 70%;
+  background-color: #d9d9d9;
+}
+
+/* DIREITA */
+
+.lado-direito{
+  width: 30%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.lado-direito label{
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #0b1650;
+}
+
+.lado-direito input{
+  width: 100%;
+  height: 65px;
+
+  border-radius: 15px;
+  border: 2px solid #3b47ff;
+
+  padding: 0 20px;
+
+  font-size: 20px;
+
+  margin-bottom: 20px;
+}
+
+.input-senha{
+  position: relative;
+}
+
+.input-senha button{
+  position: absolute;
+
+  right: 20px;
+  top: 22px;
+
+  border: none;
+  background: none;
+
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.btn-entrar{
+  width: 100%;
+  height: 65px;
+
+  border: none;
+  border-radius: 15px;
+
+  background: linear-gradient(to right, #1f5eff, #001bff);
+
+  color: white;
+
+  font-size: 28px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.btn-entrar:hover{
+  opacity: 0.9;
+}
+
+.barra{
+  width: 100%;
+  height: 70px;
+
+  position: absolute;
+  bottom: 0;
+
+  background: linear-gradient(to right, #001bff, #0010a8);
+
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.logo{
+  width: 300px;
+}
